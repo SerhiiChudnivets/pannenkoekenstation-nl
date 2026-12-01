@@ -2,4 +2,4 @@ User-agent: *
 Disallow: /trackback/
 Disallow: /play/*
 
-Sitemap: https://buns-casino.nl/sitemap.xml
+Sitemap: https://pannenkoekenstation.nl/sitemap.xml
