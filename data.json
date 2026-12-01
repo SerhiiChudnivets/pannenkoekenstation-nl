@@ -170,7 +170,7 @@
   "popup_text": "🦁 Jouw welkomstbonus: tot €5.000 + 525 gratis spins!",
   "faq_title": "Veelgestelde vragen",
   "login_text": "Inloggen",
-  "register_text": "Aanmelden",
+  "register_text": "Registratie",
   "slots_title": "Speelautomaten",
   "bonus_title": "Bonussen en acties ",
   "get_bonus_btn_text": "Ontdek meer",
@@ -366,8 +366,8 @@
     }
   ],
   "url": "pannenkoekenstation.nl",
-  "_generated_at": "2026-12-01T12:08:09.498Z",
+  "_generated_at": "2026-12-01T12:09:57.324Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-01T12:08:10.256Z",
-  "_deploy_trigger": "mxut1"
+  "_last_deploy": "2026-12-01T12:09:58.095Z",
+  "_deploy_trigger": "6n3ft8"
 }
