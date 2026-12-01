@@ -22,7 +22,7 @@
       "heroTitle": "Betwinity Casino",
       "heroSubtitle": "Tot €5.000 + 525 gratis spins",
       "heroBadge": "Exclusief voor nieuwe spelers",
-      "ctaText": "Ontdek meer",
+      "ctaText": "Claim Bonus",
       "tagline": "Verdeeld over je eerste vijf stortingen.",
       "heroImage": "/uploads/betwinity-casino-banner.webp",
       "template": "homepage",
@@ -101,7 +101,7 @@
       "html_head": "<meta name=\"google-site-verification\" content=\"KEhCEdYXc7hJ-LKjrYBturj0XdLvtcAN_6YJRn1SMa8\" />\n<link rel=\"canonical\" href=\"https://pannenkoekenstation.nl/stoomtram/\">\n<link rel=\"alternate\" hreflang=\"nl-NL\" href=\"https://pannenkoekenstation.nl/stoomtram/\">\n<link rel=\"alternate\" hreflang=\"nl\" href=\"https://pannenkoekenstation.nl/stoomtram/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://pannenkoekenstation.nl/stoomtram/\">\n\n",
       "faq_title": "Veelgestelde vragen",
       "hero_badge": "Exclusief voor nieuwe spelers",
-      "cta_text": "Ontdek meer"
+      "cta_text": "Claim Bonus"
     }
   ],
   "faq_schema": {
@@ -163,7 +163,7 @@
   "hero_title": "Betwinity Casino",
   "hero_subtitle": "Tot €5.000 + 525 gratis spins",
   "hero_badge": "Exclusief voor nieuwe spelers",
-  "cta_text": "Ontdek meer",
+  "cta_text": "Claim Bonus",
   "tagline": "Verdeeld over je eerste vijf stortingen.",
   "features_list": null,
   "footer_text": "© 2026. Betwinity Casino. All rights reserved",
@@ -173,7 +173,7 @@
   "register_text": "Aanmelden",
   "slots_title": "Speelautomaten",
   "bonus_title": "Bonussen en acties ",
-  "get_bonus_btn_text": "Claim je bonus",
+  "get_bonus_btn_text": "Ontdek meer",
   "redirect_link": "/play/",
   "home_name": "Betwinity Casino",
   "subdomains": null,
@@ -366,8 +366,8 @@
     }
   ],
   "url": "pannenkoekenstation.nl",
-  "_generated_at": "2026-12-01T12:03:37.547Z",
+  "_generated_at": "2026-12-01T12:06:51.288Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-01T12:03:38.263Z",
-  "_deploy_trigger": "z8vml"
+  "_last_deploy": "2026-12-01T12:06:52.091Z",
+  "_deploy_trigger": "q1uiq"
 }
