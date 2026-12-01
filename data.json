@@ -92,18 +92,9 @@
   "color_highlight_text": "#a45cff",
   "color_main_btn_text": "#ffffff",
   "cta_background": "#a45cff",
-  "logo": {
-    "url": "/uploads/dd8cfdfe015fb263cf71e1f3ba8235a5.webp",
-    "alt": "buns casino logo"
-  },
-  "popup_logo": {
-    "url": "/uploads/dd8cfdfe015fb263cf71e1f3ba8235a5.webp",
-    "alt": "buns casino logo"
-  },
-  "main_background_img": {
-    "url": "/uploads/787417d08973427815e71d74a587f845.webp",
-    "alt": "buns casino banner"
-  },
+  "logo": null,
+  "popup_logo": null,
+  "main_background_img": null,
   "header_menu": [
     {
       "link": "/play/",
@@ -275,8 +266,8 @@
     }
   ],
   "url": "pannenkoekenstation.nl",
-  "_generated_at": "2026-12-01T10:31:26.175Z",
+  "_generated_at": "2026-12-01T10:32:18.223Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-01T10:31:26.865Z",
-  "_deploy_trigger": "0ugiwm"
+  "_last_deploy": "2026-12-01T10:32:19.093Z",
+  "_deploy_trigger": "k6z6e6"
 }
